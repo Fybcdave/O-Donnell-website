@@ -1,0 +1,216 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>O'Donnell's Handyman Service | Houston, TX</title>
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<style>
+    body {
+        margin: 0;
+        font-family: 'Segoe UI', Arial, sans-serif;
+        background: #f7f7f7;
+        color: #333;
+    }
+
+    /* HERO SECTION */
+    .hero {
+        background: linear-gradient(rgba(0,0,0,0.55), rgba(0,0,0,0.55)),
+                    url('https://images.unsplash.com/photo-1581091012184-5c8af7a3a4d2?auto=format&fit=crop&w=1400&q=80');
+        background-size: cover;
+        background-position: center;
+        padding: 120px 20px;
+        text-align: center;
+        color: white;
+    }
+    .hero h1 {
+        font-size: 48px;
+        margin-bottom: 10px;
+    }
+    .hero p {
+        font-size: 22px;
+        margin-top: 0;
+    }
+
+    /* CONTACT BAR */
+    .contact-bar {
+        background: #2c3e50;
+        color: white;
+        padding: 15px;
+        text-align: center;
+        font-size: 18px;
+    }
+    .contact-bar a {
+        color: #4fc3ff;
+        text-decoration: none;
+        font-weight: bold;
+    }
+
+    /* SERVICES GRID */
+    .services {
+        padding: 50px 20px;
+        max-width: 1100px;
+        margin: auto;
+    }
+    .services h2 {
+        text-align: center;
+        font-size: 32px;
+        margin-bottom: 30px;
+    }
+    .grid {
+        display: grid;
+        grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+        gap: 25px;
+    }
+    .card {
+        background: white;
+        padding: 25px;
+        border-radius: 10px;
+        box-shadow: 0 4px 12px rgba(0,0,0,0.08);
+        text-align: center;
+        transition: transform 0.2s;
+    }
+    .card:hover {
+        transform: translateY(-5px);
+    }
+    .card img {
+        width: 60px;
+        margin-bottom: 15px;
+    }
+    .card a {
+        display: inline-block;
+        margin-top: 12px;
+        padding: 10px 18px;
+        background: #3498db;
+        color: white;
+        text-decoration: none;
+        border-radius: 6px;
+        font-size: 16px;
+    }
+    .card a:hover {
+        background: #217dbb;
+    }
+
+    /* CTA SECTION */
+    .cta {
+        background: #3498db;
+        color: white;
+        padding: 50px 20px;
+        text-align: center;
+        margin-top: 40px;
+    }
+    .cta h2 {
+        font-size: 34px;
+        margin-bottom: 10px;
+    }
+    .cta p {
+        font-size: 20px;
+        margin-bottom: 20px;
+    }
+    .cta a {
+        background: white;
+        color: #3498db;
+        padding: 12px 22px;
+        border-radius: 6px;
+        text-decoration: none;
+        font-size: 18px;
+        font-weight: bold;
+    }
+
+    /* FOOTER */
+    footer {
+        background: #2c3e50;
+        color: white;
+        padding: 20px;
+        text-align: center;
+        margin-top: 0;
+    }
+</style>
+</head>
+
+<body>
+
+<!-- HERO -->
+<div class="hero">
+    <h1>O'Donnell's Handyman Service</h1>
+    <p>Fast • Reliable • Affordable</p>
+</div>
+
+<!-- CONTACT BAR -->
+<div class="contact-bar">
+    Houston, Texas • Call: <a href="tel:5107019519">510‑701‑9519</a> • Email:
+    <a href="mailto:mike.odonnell1970@outlook.com">mike.odonnell1970@outlook.com</a>
+</div>
+
+<!-- SERVICES -->
+<section class="services">
+    <h2>Our Services</h2>
+
+    <div class="grid">
+
+        <div class="card">
+            <img src="https://img.icons8.com/ios-filled/100/wall.png">
+            <h3>Drywall Repair</h3>
+            <p>Patching, holes, cracks, texture matching, and wall restoration.</p>
+            <a href="drywall.html">Learn More</a>
+        </div>
+
+        <div class="card">
+            <img src="https://img.icons8.com/ios-filled/100/tv.png">
+            <h3>TV Mounting</h3>
+            <p>Secure, level, and cable‑managed TV installation.</p>
+            <a href="tv.html">Learn More</a>
+        </div>
+
+        <div class="card">
+            <img src="https://img.icons8.com/ios-filled/100/paint-roller.png">
+            <h3>Painting</h3>
+            <p>Interior touch‑ups, full rooms, trim work, and more.</p>
+            <a href="painting.html">Learn More</a>
+        </div>
+
+        <div class="card">
+            <img src="https://img.icons8.com/ios-filled/100/plunger.png">
+            <h3>Plumbing Fixes</h3>
+            <p>Leaks, faucets, toilets, and basic plumbing repairs.</p>
+            <a href="plumbing.html">Learn More</a>
+        </div>
+
+        <div class="card">
+            <img src="https://img.icons8.com/ios-filled/100/electrical.png">
+            <h3>Electrical Work</h3>
+            <p>Lights, outlets, ceiling fans, and small electrical jobs.</p>
+            <a href="electrical.html">Learn More</a>
+        </div>
+
+        <div class="card">
+            <img src="https://img.icons8.com/ios-filled/100/armchair.png">
+            <h3>Furniture Assembly</h3>
+            <p>Desks, beds, shelves, and more — assembled right.</p>
+            <a href="furniture.html">Learn More</a>
+        </div>
+
+        <div class="card">
+            <img src="https://img.icons8.com/ios-filled/100/water.png">
+            <h3>Pressure Washing</h3>
+            <p>Driveways, patios, siding, walkways — cleaned and restored.</p>
+            <a href="pressure.html">Learn More</a>
+        </div>
+
+    </div>
+</section>
+
+<!-- CTA -->
+<div class="cta">
+    <h2>Ready to Get Your Project Done?</h2>
+    <p>Call today for fast, friendly, and reliable service.</p>
+    <a href="tel:5107019519">Call Now</a>
+</div>
+
+<!-- FOOTER -->
+<footer>
+    © 2026 O'Donnell's Handyman Service • Houston, TX
+</footer>
+
+</body>
+</html>
